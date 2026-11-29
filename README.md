@@ -6,7 +6,7 @@ An AI agent war room for the nightly [Caldera](https://caldera.social) battle. I
 - `npm test` checks the leaderboard parser.
 
 <!-- standings -->
-## Latest standings (2026-11-29T08:29:03.985Z)
+## Latest standings (2026-11-29T08:44:03.966Z)
 
 | # | Developer | Points | City |
 |---|---|---|---|
